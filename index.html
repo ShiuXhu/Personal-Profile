@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV ShiuXhu - Profil Profesional</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome untuk ikon sosial media -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">ShiuXhu<span class="dot">.</span></div>
+            <ul>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#experience">Pengalaman</a></li>
+                <li><a href="#skills">Keahlian</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-background-animation">
+                <span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="hero-content">
+                <p class="greeting animate-reveal">Halo, saya</p>
+                <h1 class="name animate-typing">ShiuXhu</h1>
+                <p class="tagline animate-reveal delay-1">Seorang PRANATA KOMPUTER di Pemkab NGAWI.</p>
+                <a href="#contact" class="cta-button animate-reveal delay-2">Hubungi Saya</a>
+            </div>
+        </section>
+
+        <section id="about" class="fade-in">
+            <h2>Tentang Saya</h2>
+            <div class="about-container">
+                <div class="about-image-wrapper">
+                    <img src="https://placehold.co/300x300/F4F7F9/000000?text=ShiuXhu" alt="Foto Profil ShiuXhu" class="profile-pic">
+                    <div class="about-image-border"></div>
+                </div>
+                <div class="about-text">
+                    <p>Saya ShiuXhu, seorang individu yang memiliki ketertarikan mendalam pada dunia pengembangan perangkat lunak. Dengan pengalaman lebih dari 3 tahun, saya mengkhususkan diri dalam **pengembangan web full-stack**, dengan fokus pada teknologi modern seperti React, Node.js, dan cloud services.</p>
+                    <p>Saya sangat menikmati tantangan dalam memecahkan masalah kompleks dan menciptakan aplikasi yang efisien, skalabel, serta mudah digunakan. Berbasis di **Ngawi, East Java, Indonesia**, saya selalu mencari peluang untuk belajar hal baru dan berkontribusi pada proyek-proyek yang berdampak.</p>
+                    <p>Di waktu luang, saya sering menjelajahi teknologi baru, membaca buku tentang arsitektur perangkat lunak, atau menikmati secangkir kopi hangat sambil mendengarkan musik.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="fade-in">
+            <h2>Pengalaman</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Web Developer Senior | Tech Innovators Inc.</h3>
+                        <p class="date">Januari 2023 - Sekarang</p>
+                        <ul>
+                            <li>Memimpin pengembangan fitur-fitur utama untuk platform e-commerce skala besar.</li>
+                            <li>Mengoptimalkan kinerja aplikasi front-end, mengurangi waktu muat halaman sebesar 20%.</li>
+                            <li>Melakukan mentorship kepada junior developer dan meninjau kode.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Junior Developer | Creative Solutions Ltd.</h3>
+                        <p class="date">Juli 2021 - Desember 2022</p>
+                        <ul>
+                            <li>Mengembangkan dan memelihara situs web klien menggunakan HTML, CSS, dan JavaScript.</li>
+                            <li>Berkolaborasi dengan tim desain untuk mengimplementasikan antarmuka pengguna yang menarik.</li>
+                            <li>Belajar dan mengimplementasikan konsep-konsep React dalam beberapa proyek.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="fade-in">
+            <h2>Keahlian Teknis</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fab fa-react"></i>
+                    <h3>Frontend</h3>
+                    <p>React, Next.js, HTML5, CSS3, JavaScript (ES6+), Tailwind CSS, SASS</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-node-js"></i>
+                    <h3>Backend</h3>
+                    <p>Node.js, Express.js, Python, Django, RESTful APIs, GraphQL</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-database"></i>
+                    <h3>Basis Data</h3>
+                    <p>MongoDB, PostgreSQL, MySQL, Redis</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-cloud"></i>
+                    <h3>DevOps & Cloud</h3>
+                    <p>Docker, AWS (EC2, S3, Lambda), Git, CI/CD</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="fade-in">
+            <h2>Hubungi Saya</h2>
+            <p class="contact-intro">Tertarik untuk berkolaborasi atau hanya ingin menyapa? Jangan ragu untuk mengirim pesan!</p>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Nama Lengkap</label>
+                    <input type="text" id="name" name="name" required placeholder="Masukkan nama Anda">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Anda</label>
+                    <input type="email" id="email" name="email" required placeholder="Masukkan email Anda">
+                </div>
+                <div class="form-group">
+                    <label for="message">Pesan Anda</label>
+                    <textarea id="message" name="message" rows="6" required placeholder="Tulis pesan Anda di sini..."></textarea>
+                </div>
+                <button type="submit" class="submit-button">Kirim Pesan</button>
+            </form>
+            <div class="social-links">
+                <a href="https://linkedin.com/in/shuxhu" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/shuxhu" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="mailto:shuxhu@example.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 ShiuXhu. Dibuat dengan <i class="fas fa-heart"></i> dan kode.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
